@@ -6,6 +6,7 @@
   "workers_dev": false,
   "routes": [
     { "pattern": "tortiepoint.com/*", "zone_name": "tortiepoint.com" },
-    { "pattern": "www.tortiepoint.com/*", "zone_name": "tortiepoint.com" }
+    // A custom domain: Cloudflare creates www's DNS record and certificate.
+    { "pattern": "www.tortiepoint.com", "custom_domain": true }
   ]
 }
