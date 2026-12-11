@@ -1,0 +1,11 @@
+{
+  // Static site on Cloudflare Workers static assets:  npx wrangler deploy
+  "name": "tortiepoint-site",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page" },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "tortiepoint.com/*", "zone_name": "tortiepoint.com" },
+    { "pattern": "www.tortiepoint.com/*", "zone_name": "tortiepoint.com" }
+  ]
+}
